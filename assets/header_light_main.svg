@@ -60,9 +60,9 @@
 
       .identity-sub-light {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif;
-        font-size: 19px;
+        font-size: 18px;
         font-weight: 600;
-        letter-spacing: 10px;
+        letter-spacing: 8px;
         fill: #52525B;
       }
 
@@ -88,10 +88,10 @@
     <text class="name-text-light" text-anchor="middle" filter="url(#darkGlowLight)">MD ZUBAIR</text>
   </g>
 
-  <!-- 2. Strong Builder Identity Subtitle (BUILD · SYSTEMS · AUTOMATE) -->
+  <!-- 2. Strong Builder Identity Subtitle (ENGINEER | INTEGRATE | AUTOMATE) -->
   <g transform="translate(600, 155)">
     <text class="identity-sub-light" text-anchor="middle">
-      BUILD <tspan class="dot-accent-light">·</tspan> SYSTEMS <tspan class="dot-accent-light">·</tspan> AUTOMATE
+      ENGINEER <tspan class="dot-accent-light">|</tspan> INTEGRATE <tspan class="dot-accent-light">|</tspan> AUTOMATE
     </text>
   </g>
 

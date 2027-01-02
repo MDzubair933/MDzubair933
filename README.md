@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header_main.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header_light_main.svg">
-  <img src="./assets/header_main.svg" width="100%" alt="Md Zubair — Build · Systems · Automate" />
+  <img src="./assets/header_main.svg" width="100%" alt="Md Zubair — Engineer | Integrate | Automate" />
 </picture>
 
 <br/><br/>
