@@ -1,27 +1,20 @@
 <div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header_main.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header_light_main.svg">
   <img src="./assets/header_main.svg" width="100%" alt="Md Zubair — Engineer | Integrate | Automate" />
 </picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/nav_label.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/nav_label_light.svg">
   <img src="./assets/nav_label.svg" width="750" alt="WHERE THE WORK LIVES" />
 </picture>
-
 <br/>
-
-<!-- 6 NAV/PROFILE BUTTONS — breakable spaces + uniform 102px width: 6x1 on desktop, exact 3+3 on mobile (360-430px) -->
-<a href="https://zubairsystems.tech"><img src="./assets/badges/btn_website.svg" width="102" height="28" alt="Website" /></a> <a href="https://portfolio.zubairsystems.tech"><img src="./assets/badges/btn_portfolio.svg" width="102" height="28" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/md-zubair933/"><img src="./assets/badges/btn_linkedin.svg" width="102" height="28" alt="LinkedIn" /></a> <a href="https://x.com/MDzubair933"><img src="./assets/badges/btn_x.svg" width="102" height="28" alt="X / Twitter" /></a> <a href="mailto:zubairmd1112@gmail.com"><img src="./assets/badges/btn_email.svg" width="102" height="28" alt="Email" /></a> <a href="https://builder.aws.com/community/@zubair1112"><img src="./assets/badges/btn_aws_builder.svg" width="102" height="28" alt="AWS Builder" /></a>
-
-<br/>
-
+<!-- 6 NAV/PROFILE BUTTONS — 115x31: crisp single 6x1 line on desktop, balanced wrapping on mobile -->
+<a href="https://zubairsystems.tech"><img src="./assets/badges/btn_website.svg" width="115" height="31" alt="Website" /></a> <a href="https://portfolio.zubairsystems.tech"><img src="./assets/badges/btn_portfolio.svg" width="115" height="31" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/md-zubair933/"><img src="./assets/badges/btn_linkedin.svg" width="115" height="31" alt="LinkedIn" /></a> <a href="https://x.com/MDzubair933"><img src="./assets/badges/btn_x.svg" width="115" height="31" alt="X / Twitter" /></a> <a href="mailto:zubairmd1112@gmail.com"><img src="./assets/badges/btn_email.svg" width="115" height="31" alt="Email" /></a> <a href="https://builder.aws.com/community/@zubair1112"><img src="./assets/badges/btn_aws_builder.svg" width="115" height="31" alt="AWS Builder" /></a>
+<br/><br/>
 <!-- Real Live Dynamic Profile Views & Open Source Merged PR Counters -->
 <a href="https://github.com/MDzubair933"><img src="https://komarev.com/ghpvc/?username=MDzubair933-profile&label=PROFILE%20VIEWS&color=27272A&style=for-the-badge" height="28" alt="Profile Views" /></a>&nbsp;&nbsp;<a href="#open-source-contributions"><img src="./assets/oss/badge_oss.svg" height="28" alt="Open Source Merged PRs" /></a>
-
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
