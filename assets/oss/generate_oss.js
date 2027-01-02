@@ -10,7 +10,7 @@ const MAX_CHIPS = 6;
 const OSS_DIR = __dirname;
 const REPO_ROOT = path.resolve(OSS_DIR, '..', '..');
 const README_PATH = path.join(REPO_ROOT, 'README.md');
-const ARCHIVE_PATH = path.join(REPO_ROOT, 'OPEN_SOURCE.md');
+const ARCHIVE_PATH = path.join(REPO_ROOT, 'MERGED_PRS.md');
 const DATA_PATH = path.join(OSS_DIR, 'data.json');
 
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN || '';
@@ -275,7 +275,7 @@ function buildChipsBlock(topRepos) {
 
 function updateReadmeMarkers(readme, topRepos, mergedCount) {
   const chipsHtml = buildChipsBlock(topRepos);
-  const linkLine = `<p><a href="./OPEN_SOURCE.md"><b>View all ${mergedCount} merged pull requests →</b></a></p>`;
+  const linkLine = `<p><a href="./MERGED_PRS.md"><b>View all ${mergedCount} merged pull requests →</b></a></p>`;
 
   const startMarker = '<!-- OSS-CHIPS:START -->';
   const endMarker = '<!-- OSS-CHIPS:END -->';

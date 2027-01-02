@@ -161,7 +161,7 @@ I enjoy taking ideas from an early concept to something real, useful and ready t
 <a href="https://github.com/boto/boto3/pulls?q=is%3Apr+author%3AMDzubair933+is%3Amerged"><img src="./assets/oss/repo_chip_5.svg" height="36" alt="boto/boto3" /></a>&nbsp;
 <a href="https://github.com/aws-powertools/powertools-lambda-python/pulls?q=is%3Apr+author%3AMDzubair933+is%3Amerged"><img src="./assets/oss/repo_chip_6.svg" height="36" alt="aws-powertools/powertools-lambda-python" /></a>
 <br/><br/>
-<p><a href="./OPEN_SOURCE.md"><b>View all 7 merged pull requests →</b></a></p>
+<p><a href="./MERGED_PRS.md"><b>View all 7 merged pull requests →</b></a></p>
 <!-- OSS-CHIPS:END -->
 
 <br/>
