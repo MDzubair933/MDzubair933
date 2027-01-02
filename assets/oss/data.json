@@ -1,0 +1,102 @@
+{
+  "updated": "2027-01-02",
+  "mergedCount": 7,
+  "repoCount": 6,
+  "combinedStars": 786708,
+  "topRepos": [
+    {
+      "repo": "morluto/rea",
+      "stars": 520373,
+      "count": 1,
+      "latest": "2026-12-25"
+    },
+    {
+      "repo": "langgenius/dify",
+      "stars": 164120,
+      "count": 1,
+      "latest": "2026-12-21"
+    },
+    {
+      "repo": "openai/openai-cookbook",
+      "stars": 78941,
+      "count": 1,
+      "latest": "2026-12-26"
+    },
+    {
+      "repo": "huggingface/accelerate",
+      "stars": 10009,
+      "count": 2,
+      "latest": "2026-12-31"
+    },
+    {
+      "repo": "boto/boto3",
+      "stars": 9957,
+      "count": 1,
+      "latest": "2026-12-21"
+    },
+    {
+      "repo": "aws-powertools/powertools-lambda-python",
+      "stars": 3308,
+      "count": 1,
+      "latest": "2026-12-21"
+    }
+  ],
+  "prs": [
+    {
+      "repo": "huggingface/accelerate",
+      "stars": 10009,
+      "number": 4710,
+      "title": "fix: use UTF-8 encoding for hparams.yml and SageMaker config files",
+      "url": "https://github.com/huggingface/accelerate/pull/4710",
+      "merged_at": "2026-12-31"
+    },
+    {
+      "repo": "huggingface/accelerate",
+      "stars": 10009,
+      "number": 4701,
+      "title": "fix(utils): read JSON index files with UTF-8 encoding",
+      "url": "https://github.com/huggingface/accelerate/pull/4701",
+      "merged_at": "2026-12-30"
+    },
+    {
+      "repo": "openai/openai-cookbook",
+      "stars": 78941,
+      "number": 3564,
+      "title": "Use UTF-8 when reading and writing document review reports",
+      "url": "https://github.com/openai/openai-cookbook/pull/3564",
+      "merged_at": "2026-12-26"
+    },
+    {
+      "repo": "morluto/rea",
+      "stars": 520373,
+      "number": 23260,
+      "title": "refactor: reuse the shared isAborted guard in four modules",
+      "url": "https://github.com/morluto/rea/pull/23260",
+      "merged_at": "2026-12-25"
+    },
+    {
+      "repo": "langgenius/dify",
+      "stars": 164120,
+      "number": 49089,
+      "title": "fix(scripts): use explicit UTF-8 encoding in dev scripts",
+      "url": "https://github.com/langgenius/dify/pull/49089",
+      "merged_at": "2026-12-21"
+    },
+    {
+      "repo": "boto/boto3",
+      "stars": 9957,
+      "number": 4896,
+      "title": "docs(guide): use HTTPS for AWS documentation links in cw-examples.rst",
+      "url": "https://github.com/boto/boto3/pull/4896",
+      "merged_at": "2026-12-21"
+    },
+    {
+      "repo": "aws-powertools/powertools-lambda-python",
+      "stars": 3308,
+      "number": 9040,
+      "title": "docs(circuit_breaker): wrap paragraph exceeding MD013 line length",
+      "url": "https://github.com/aws-powertools/powertools-lambda-python/pull/9040",
+      "merged_at": "2026-12-21"
+    }
+  ]
+}

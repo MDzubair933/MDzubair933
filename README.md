@@ -21,8 +21,8 @@
 
 <br/>
 
-<!-- Real Live Dynamic Profile Views Counter (Auto-Increments on Every Refresh) -->
-<a href="https://github.com/MDzubair933"><img src="https://komarev.com/ghpvc/?username=MDzubair933-profile&label=PROFILE%20VIEWS&color=27272A&style=flat-square" height="30" alt="Profile Views" /></a>
+<!-- Real Live Dynamic Profile Views & Open Source Merged PR Counters -->
+<a href="https://github.com/MDzubair933"><img src="https://komarev.com/ghpvc/?username=MDzubair933-profile&label=PROFILE%20VIEWS&color=27272A&style=flat-square" height="30" alt="Profile Views" /></a>&nbsp;&nbsp;<a href="#open-source-contributions"><img src="./assets/oss/badge_oss.svg" height="30" alt="Open Source Merged PRs" /></a>
 
 </div>
 
@@ -139,6 +139,32 @@ I enjoy taking ideas from an early concept to something real, useful and ready t
 
 <br/><br/>
 
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Open Source Contributions
+
+<div align="center">
+<br/>
+
+<!-- Fixed-height 3-card OSS summary row matching Contribution Activity -->
+<img src="./assets/oss/oss_cards_row.svg" width="100%" alt="Open Source Merged PR Metrics" />
+
+<br/><br/>
+
+<!-- OSS-CHIPS:START -->
+<a href="https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AMDzubair933+is%3Amerged"><img src="./assets/oss/repo_chip_1.svg" height="36" alt="morluto/rea" /></a>&nbsp;
+<a href="https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3AMDzubair933+is%3Amerged"><img src="./assets/oss/repo_chip_2.svg" height="36" alt="langgenius/dify" /></a>&nbsp;
+<a href="https://github.com/openai/openai-cookbook/pulls?q=is%3Apr+author%3AMDzubair933+is%3Amerged"><img src="./assets/oss/repo_chip_3.svg" height="36" alt="openai/openai-cookbook" /></a>&nbsp;
+<a href="https://github.com/huggingface/accelerate/pulls?q=is%3Apr+author%3AMDzubair933+is%3Amerged"><img src="./assets/oss/repo_chip_4.svg" height="36" alt="huggingface/accelerate" /></a>&nbsp;
+<a href="https://github.com/boto/boto3/pulls?q=is%3Apr+author%3AMDzubair933+is%3Amerged"><img src="./assets/oss/repo_chip_5.svg" height="36" alt="boto/boto3" /></a>&nbsp;
+<a href="https://github.com/aws-powertools/powertools-lambda-python/pulls?q=is%3Apr+author%3AMDzubair933+is%3Amerged"><img src="./assets/oss/repo_chip_6.svg" height="36" alt="aws-powertools/powertools-lambda-python" /></a>
+<br/><br/>
+<p><a href="./OPEN_SOURCE.md"><b>View all 7 merged pull requests →</b></a></p>
+<!-- OSS-CHIPS:END -->
+
+<br/>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />

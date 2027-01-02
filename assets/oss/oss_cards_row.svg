@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="110" viewBox="0 0 750 110" fill="none">
+  <style>
+    * { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Ubuntu, "Helvetica Neue", sans-serif; }
+  </style>
+
+  <!-- Card 1: Merged External PRs -->
+  <g transform="translate(0, 0)">
+    <rect width="234" height="108" rx="10" fill="#0C0A09" stroke="#1C1917" stroke-width="1.2" />
+    <text x="117" y="50" text-anchor="middle" font-size="28" font-weight="700" fill="#E8D5B7">7</text>
+    <text x="117" y="78" text-anchor="middle" font-size="13" font-weight="500" fill="#8B95A3">Merged External PRs</text>
+  </g>
+
+  <!-- Card 2: Major Repositories -->
+  <g transform="translate(258, 0)">
+    <rect width="234" height="108" rx="10" fill="#0C0A09" stroke="#1C1917" stroke-width="1.2" />
+    <text x="117" y="50" text-anchor="middle" font-size="28" font-weight="700" fill="#E8D5B7">6</text>
+    <text x="117" y="78" text-anchor="middle" font-size="13" font-weight="500" fill="#8B95A3">Repositories</text>
+  </g>
+
+  <!-- Card 3: Combined Stars -->
+  <g transform="translate(516, 0)">
+    <rect width="234" height="108" rx="10" fill="#0C0A09" stroke="#1C1917" stroke-width="1.2" />
+    <text x="117" y="50" text-anchor="middle" font-size="28" font-weight="700" fill="#E8D5B7">786k+</text>
+    <text x="117" y="78" text-anchor="middle" font-size="13" font-weight="500" fill="#8B95A3">Combined Repo Stars</text>
+  </g>
+</svg>
