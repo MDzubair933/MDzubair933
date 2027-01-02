@@ -113,16 +113,16 @@
   <!-- 4. Typing Reveal Statements with GPU Smooth Reveal (Enlarged 30px) -->
   <!-- Statement 1 -->
   <g clip-path="url(#typeClip1)">
-    <text x="600" y="248" class="statement-text">Performance is not a feature. It's the baseline.</text>
+    <text x="600" y="248" class="statement-text">Engineering systems that run without you.</text>
   </g>
 
   <!-- Statement 2 -->
   <g clip-path="url(#typeClip2)">
-    <text x="600" y="248" class="statement-text">Building web systems that actually perform.</text>
+    <text x="600" y="248" class="statement-text">Making complex workflows simple to run.</text>
   </g>
 
   <!-- Statement 3 -->
   <g clip-path="url(#typeClip3)">
-    <text x="600" y="248" class="statement-text">Shipping AI pipelines that run themselves.</text>
+    <text x="600" y="248" class="statement-text">Web platforms and AI agents built to scale.</text>
   </g>
 </svg>
