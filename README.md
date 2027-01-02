@@ -6,8 +6,6 @@
   <img src="./assets/header_main.svg" width="100%" alt="Md Zubair — Engineer | Integrate | Automate" />
 </picture>
 
-<br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/nav_label.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/nav_label_light.svg">
