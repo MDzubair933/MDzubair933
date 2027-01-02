@@ -2,8 +2,8 @@ name: Auto-Update 3D Contribution Activity
 
 on:
   schedule:
-    # Har 6 ghante me automatically chalega
-    - cron: '0 */6 * * *'
+    # Har 12 ghante me automatically chalega
+    - cron: '0 */12 * * *'
   workflow_dispatch:
 
 jobs:
