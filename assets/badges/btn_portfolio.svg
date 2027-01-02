@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="36" viewBox="0 0 132 36" fill="none">
+  <!-- Gold Themed Container matching MD ZUBAIR hero -->
+  <rect width="132" height="36" rx="6" fill="#261E0D" stroke="#E6B85C" stroke-width="1.2" />
+  <!-- 4-Edition Bento Grid Mark (Studio, Agentic, Editorial, Index) -->
+  <g transform="translate(26, 9)">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C96B" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+      <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+      <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+      <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+    </svg>
+  </g>
+  <text x="52" y="22.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.3" fill="#FEF3C7">Portfolio</text>
+</svg>
