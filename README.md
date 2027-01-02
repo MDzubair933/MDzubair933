@@ -22,7 +22,7 @@
 <br/>
 
 <!-- Real Live Dynamic Profile Views & Open Source Merged PR Counters -->
-<a href="https://github.com/MDzubair933"><img src="https://komarev.com/ghpvc/?username=MDzubair933-profile&label=PROFILE%20VIEWS&color=27272A&style=flat-square" height="30" alt="Profile Views" /></a>&nbsp;&nbsp;<a href="#open-source-contributions"><img src="./assets/oss/badge_oss.svg" height="30" alt="Open Source Merged PRs" /></a>
+<a href="https://github.com/MDzubair933"><img src="https://komarev.com/ghpvc/?username=MDzubair933-profile&label=PROFILE%20VIEWS&color=27272A&style=for-the-badge" height="28" alt="Profile Views" /></a>&nbsp;&nbsp;<a href="#open-source-contributions"><img src="./assets/oss/badge_oss.svg" height="28" alt="Open Source Merged PRs" /></a>
 
 </div>
 

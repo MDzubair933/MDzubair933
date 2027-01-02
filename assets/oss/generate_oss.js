@@ -153,30 +153,21 @@ function buildTopRepos(prs) {
 }
 
 function renderTopBadgeSvg(mergedCount) {
-  // Exact flat-square 30px height visual match to komarev PROFILE VIEWS badge
+  // Exact 28px height & typography match to komarev's style=for-the-badge PROFILE VIEWS pill
   const leftLabel = 'OPEN SOURCE';
   const rightLabel = `${mergedCount} MERGED`;
-  const leftW = 104;
-  const rightW = Math.max(82, measureTextWidth(rightLabel, 11) + 22);
+  const leftW = 108;
+  const rightW = Math.max(88, measureTextWidth(rightLabel, 10) + 32);
   const totalW = leftW + rightW;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalW}" height="30" viewBox="0 0 ${totalW} 30" role="img" aria-label="${leftLabel}: ${rightLabel}">
-  <defs>
-    <linearGradient id="ossLeftGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#555555" />
-      <stop offset="100%" stop-color="#3F3F46" />
-    </linearGradient>
-    <linearGradient id="ossRightGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#2F2C2A" />
-      <stop offset="100%" stop-color="#27272A" />
-    </linearGradient>
-  </defs>
-  <rect width="${leftW}" height="30" fill="url(#ossLeftGrad)" />
-  <rect x="${leftW}" width="${rightW}" height="30" fill="url(#ossRightGrad)" />
-  <rect x="0.5" y="0.5" width="${totalW - 1}" height="29" fill="none" stroke="#3F3F46" stroke-opacity="0.45" />
-  <g font-family="Verdana, Geneva, DejaVu Sans, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" text-rendering="geometricPrecision">
-    <text x="${leftW / 2}" y="19" text-anchor="middle" fill="#FFFFFF" font-weight="600" letter-spacing="0.4">${escapeXml(leftLabel)}</text>
-    <text x="${leftW + rightW / 2}" y="19" text-anchor="middle" fill="#E8D5B7" font-weight="700" letter-spacing="0.3">${escapeXml(rightLabel)}</text>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalW}" height="28" viewBox="0 0 ${totalW} 28" role="img" aria-label="${leftLabel}: ${rightLabel}">
+  <g shape-rendering="crispEdges">
+    <rect width="${leftW}" height="28" fill="#555555" />
+    <rect x="${leftW}" width="${rightW}" height="28" fill="#27272A" />
+  </g>
+  <g text-anchor="middle" text-rendering="geometricPrecision" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" letter-spacing="1.1">
+    <text x="${leftW / 2}" y="17.5" fill="#FFFFFF">${escapeXml(leftLabel)}</text>
+    <text x="${leftW + rightW / 2}" y="17.5" fill="#E8D5B7" font-weight="bold">${escapeXml(rightLabel)}</text>
   </g>
 </svg>
 `;
